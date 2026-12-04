@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img"><title>Illustration Kreativ Bunt</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f5f1ed"/><stop offset="1" stop-color="#f0e5e0"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#8a5a50" flood-opacity=".18"/>
+  </filter>
+  <clipPath id="nail"><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z"/></clipPath>
+  
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<circle cx="510.0" cy="90.0" r="132.0" fill="#fff" opacity=".35"/>
+<circle cx="60.0" cy="540.0" r="108.0" fill="#d9a89f" opacity=".12"/><g transform="translate(95.8 371.3) rotate(-28) scale(1.45)" filter="url(#soft)"><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="#f2a7a0"/><g clip-path="url(#nail)"><rect x="-22" y="-70" width="10" height="120" fill="url(#shine)" transform="rotate(8)"/></g><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="none" stroke="#000" stroke-opacity=".06" stroke-width="2"/></g>
+<g transform="translate(194.8 318.1) rotate(-14) scale(1.45)" filter="url(#soft)"><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="#f6c983"/><g clip-path="url(#nail)"><rect x="-22" y="-70" width="10" height="120" fill="url(#shine)" transform="rotate(8)"/></g><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="none" stroke="#000" stroke-opacity=".06" stroke-width="2"/></g>
+<g transform="translate(300.0 292.0) rotate(0) scale(1.45)" filter="url(#soft)"><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="#a9d3c0"/><g clip-path="url(#nail)"><rect x="-22" y="-70" width="10" height="120" fill="url(#shine)" transform="rotate(8)"/></g><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="none" stroke="#000" stroke-opacity=".06" stroke-width="2"/></g>
+<g transform="translate(405.2 318.1) rotate(14) scale(1.45)" filter="url(#soft)"><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="#a9c2e8"/><g clip-path="url(#nail)"><rect x="-22" y="-70" width="10" height="120" fill="url(#shine)" transform="rotate(8)"/></g><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="none" stroke="#000" stroke-opacity=".06" stroke-width="2"/></g>
+<g transform="translate(504.2 371.3) rotate(28) scale(1.45)" filter="url(#soft)"><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="#c8a9e0"/><g clip-path="url(#nail)"><rect x="-22" y="-70" width="10" height="120" fill="url(#shine)" transform="rotate(8)"/></g><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="none" stroke="#000" stroke-opacity=".06" stroke-width="2"/></g><path d="M 315 135 Q 315 143 323 143 Q 315 143 315 151 Q 315 143 307 143 Q 315 143 315 135 Z" fill="#fff" opacity="0.8"/><path d="M 501 181 Q 501 191 511 191 Q 501 191 501 201 Q 501 191 491 191 Q 501 191 501 181 Z" fill="#fff" opacity="0.8"/><path d="M 529 48 Q 529 58 539 58 Q 529 58 529 68 Q 529 58 519 58 Q 529 58 529 48 Z" fill="#fff" opacity="0.8"/><path d="M 220 135 Q 220 143 228 143 Q 220 143 220 151 Q 220 143 212 143 Q 220 143 220 135 Z" fill="#fff" opacity="0.8"/>
+</svg>

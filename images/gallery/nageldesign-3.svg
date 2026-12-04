@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img"><title>Illustration French Nails</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f5f1ed"/><stop offset="1" stop-color="#f0e5e0"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#8a5a50" flood-opacity=".18"/>
+  </filter>
+  <clipPath id="nail"><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z"/></clipPath>
+  
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<circle cx="510.0" cy="90.0" r="132.0" fill="#fff" opacity=".35"/>
+<circle cx="60.0" cy="540.0" r="108.0" fill="#d9a89f" opacity=".12"/><g transform="translate(95.8 371.3) rotate(-28) scale(1.45)" filter="url(#soft)"><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="#f7ddd6"/><g clip-path="url(#nail)"><path d="M -40 -30 Q 0 -10 40 -30 L 40 -90 L -40 -90 Z" fill="#fffdfb"/><rect x="-22" y="-70" width="10" height="120" fill="url(#shine)" transform="rotate(8)"/></g><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="none" stroke="#000" stroke-opacity=".06" stroke-width="2"/></g>
+<g transform="translate(194.8 318.1) rotate(-14) scale(1.45)" filter="url(#soft)"><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="#f7ddd6"/><g clip-path="url(#nail)"><path d="M -40 -30 Q 0 -10 40 -30 L 40 -90 L -40 -90 Z" fill="#fffdfb"/><rect x="-22" y="-70" width="10" height="120" fill="url(#shine)" transform="rotate(8)"/></g><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="none" stroke="#000" stroke-opacity=".06" stroke-width="2"/></g>
+<g transform="translate(300.0 292.0) rotate(0) scale(1.45)" filter="url(#soft)"><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="#f7ddd6"/><g clip-path="url(#nail)"><path d="M -40 -30 Q 0 -10 40 -30 L 40 -90 L -40 -90 Z" fill="#fffdfb"/><rect x="-22" y="-70" width="10" height="120" fill="url(#shine)" transform="rotate(8)"/></g><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="none" stroke="#000" stroke-opacity=".06" stroke-width="2"/></g>
+<g transform="translate(405.2 318.1) rotate(14) scale(1.45)" filter="url(#soft)"><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="#f7ddd6"/><g clip-path="url(#nail)"><path d="M -40 -30 Q 0 -10 40 -30 L 40 -90 L -40 -90 Z" fill="#fffdfb"/><rect x="-22" y="-70" width="10" height="120" fill="url(#shine)" transform="rotate(8)"/></g><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="none" stroke="#000" stroke-opacity=".06" stroke-width="2"/></g>
+<g transform="translate(504.2 371.3) rotate(28) scale(1.45)" filter="url(#soft)"><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="#f7ddd6"/><g clip-path="url(#nail)"><path d="M -40 -30 Q 0 -10 40 -30 L 40 -90 L -40 -90 Z" fill="#fffdfb"/><rect x="-22" y="-70" width="10" height="120" fill="url(#shine)" transform="rotate(8)"/></g><path d="M -34 62 L -34 -8 C -34 -46 -14 -72 0 -78 C 14 -72 34 -46 34 -8 L 34 62 Q 34 74 22 74 L -22 74 Q -34 74 -34 62 Z" fill="none" stroke="#000" stroke-opacity=".06" stroke-width="2"/></g><path d="M 87 73 Q 87 83 97 83 Q 87 83 87 93 Q 87 83 77 83 Q 87 83 87 73 Z" fill="#fff" opacity="0.8"/><path d="M 400 79 Q 400 87 408 87 Q 400 87 400 95 Q 400 87 392 87 Q 400 87 400 79 Z" fill="#fff" opacity="0.8"/><path d="M 411 50 Q 411 64 425 64 Q 411 64 411 78 Q 411 64 397 64 Q 411 64 411 50 Z" fill="#fff" opacity="0.8"/><path d="M 214 43 Q 214 57 228 57 Q 214 57 214 71 Q 214 57 200 57 Q 214 57 214 43 Z" fill="#fff" opacity="0.8"/>
+</svg>
