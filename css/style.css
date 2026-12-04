@@ -1589,18 +1589,3 @@ li {
         transition-duration: 0.01ms !important;
     }
 }
-
-@media (prefers-color-scheme: dark) {
-    body {
-        background-color: #1a1a1a;
-        color: #e0e0e0;
-    }
-    
-    .navbar,
-    .service-card,
-    .contact-card,
-    .concept-card {
-        background-color: #242424;
-        border-color: #404040;
-    }
-}
